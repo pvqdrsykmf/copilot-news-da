@@ -1,7 +1,7 @@
 {
   "meta": {
     "edition": "Febbraio – Giugno 2026",
-    "updated": "9 nov 2026",
+    "updated": "16 nov 2026",
     "alert": {
       "active": true,
       "text": "Dal 15 aprile 2026 Copilot non è più gratuito nelle app Office per molti utenti. Cerca la scheda \"Copilot sparisce da Word, Excel e PowerPoint\" per capire se sei coinvolto."
@@ -1071,7 +1071,7 @@
       "ico": "🔍",
       "name": "PowerPoint Live in Teams: Copilot spiega i termini durante la presentazione",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Nelle riunioni Teams con PowerPoint Live, i partecipanti potranno <strong>selezionare un termine o acronimo nelle slide e chiedere a Copilot una spiegazione privata</strong> — senza interrompere il presentatore. Annunciato per metà maggio 2026, ma rollout non ancora confermato nei release notes ufficiali Microsoft (ultimo aggiornamento: 19 maggio 2026).",
       "example": "Il CFO sta presentando i risultati Q2. Nelle slide appare 'EBITDA adjusted'. Il nuovo collega non conosce il termine: lo seleziona, chiede a Copilot — riceve la spiegazione sul suo schermo in privato. La presentazione continua senza interruzioni.",
       "source": {
@@ -1094,8 +1094,6 @@
       },
       "rollout": {
         "stage": "ga",
-        "changedFrom": "preview",
-        "changedOn": "9 nov 2026",
         "note": "GA agosto 2026 — confermato nelle Release Notes ufficiali M365 Copilot (25 agosto 2026). Windows."
       }
     },
@@ -2969,7 +2967,7 @@
       "ico": "🧰",
       "name": "Skill personalizzate in Copilot Chat: Copilot impara il tuo stile",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026, le <strong>skill personalizzate</strong> — precedentemente disponibili solo in Copilot Cowork — arrivano in <strong>Copilot Chat</strong>. Con linguaggio naturale crei istruzioni di comportamento persistenti (formato risposte, stile, struttura output) che Copilot Chat applica automaticamente nelle sessioni future. Le skill si sincronizzano tra Copilot Chat e Cowork.",
       "example": "Crei una skill 'Verbale riunione': 'usa sempre Decisioni / Azioni con responsabile e scadenza / Punti aperti'. Da quel momento ogni verbale che chiedi in Copilot Chat esce nel tuo formato — senza doverlo specificare ogni volta.",
       "detail": {
@@ -3002,7 +3000,7 @@
       "ico": "📁",
       "name": "Progetti in Copilot Chat: raggruppa conversazioni, file e task in un unico spazio",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026, i <strong>Progetti</strong> — precedentemente disponibili solo in Copilot Cowork — arrivano in <strong>Copilot Chat</strong>. Raggruppa conversazioni correlate, istruzioni, file e task in un unico spazio persistente. Una <strong>vista Outputs centralizzata</strong> raccoglie tutti gli artefatti prodotti (documenti, presentazioni, email). Il contesto del progetto viene ricordato: riprendi da dove hai lasciato senza dover rispiegare tutto.",
       "example": "Crei il progetto 'Proposta Cliente X': ci aggiungi le email di contesto, i file e le conversazioni precedenti con Copilot. Ogni volta che riapri il progetto, Copilot conosce già tutta la storia — nessun recap necessario.",
       "detail": {
@@ -3035,7 +3033,7 @@
       "ico": "⚠️",
       "name": "Limiti di utilizzo per Copilot Chat senza licenza a pagamento",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026, Microsoft introduce <strong>limiti di utilizzo equo (fair use)</strong> per le funzionalità avanzate di <strong>Copilot Chat senza licenza Microsoft 365 Copilot a pagamento</strong>. I limiti sono partiti il <strong>2 novembre 2026</strong> per organizzazioni con 2.000 o meno utenti e sono attivi dal <strong>9 novembre 2026</strong> per le organizzazioni più grandi. Chi ha già la licenza M365 Copilot a pagamento non subisce alcuna modifica.",
       "example": "Se usi Copilot Chat senza la licenza M365 Copilot a pagamento (€30/mese), alcune funzionalità avanzate come la connessione ai dati aziendali potrebbero essere limitate nel numero di utilizzi giornalieri o mensili. Per chi ha la licenza, tutto rimane invariato.",
       "detail": {
@@ -3064,7 +3062,7 @@
       "ico": "🔗",
       "name": "Copilot in Excel: i risultati mostrano link diretti alle celle e ai fogli modificati",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026, le risposte di <strong>Copilot in Excel</strong> includono <strong>link cliccabili</strong> che portano direttamente alle celle, ai fogli, ai range e agli oggetti (grafici, forme) che Copilot ha modificato o citato nella risposta. Non devi più cercare manualmente nel foglio cosa ha cambiato: segui il link e sei esattamente nel punto giusto.",
       "example": "Hai chiesto a Copilot di aggiungere una colonna con i totali mensili. Nella risposta appare un link '[Foglio2 — C3:C15]': clicchi e sei direttamente sulle celle appena create, pronto a verificare il risultato senza scorrerci su.",
       "detail": {
@@ -3097,7 +3095,7 @@
       "ico": "📋",
       "name": "SharePoint: crea Liste di Microsoft con una frase in linguaggio naturale",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026, gli utenti Copilot possono <strong>creare Microsoft Lists tramite il SharePoint list agent</strong> descrivendo la struttura in linguaggio naturale. Scrivi cosa vuoi tracciare — 'una lista di richieste IT con priorità, stato e responsabile' — e Copilot genera la lista con le colonne giuste, già pronta all'uso. Non devi più configurare manualmente le colonne.",
       "example": "Hai bisogno di tracciare le richieste di acquisto del team. Scrivi al SharePoint list agent: 'crea una lista per le richieste di acquisto con colonne Articolo, Fornitore, Importo, Stato e Responsabile'. In pochi secondi la lista è pronta su SharePoint.",
       "detail": {
@@ -3121,6 +3119,134 @@
       "rollout": {
         "stage": "ga",
         "note": "Rilasciato novembre 2026. Disponibile per utenti con licenza Microsoft 365 Copilot."
+      }
+    },
+    {
+      "id": "ppt-ref-theme",
+      "app": "PowerPoint",
+      "cat": "c-ppt",
+      "ico": "📎",
+      "name": "PowerPoint: Copilot applica il tema di una presentazione esistente a una nuova",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), quando crei una presentazione con Copilot in PowerPoint puoi <strong>allegare una PPT esistente</strong> come riferimento: Copilot applica automaticamente il suo tema, la palette colori e i font alla nuova presentazione. Utile quando hai già un deck con il tuo stile e vuoi mantenere la coerenza visiva nelle nuove slide generate.",
+      "example": "Vuoi creare una nuova presentazione commerciale con lo stesso look del tuo deck aziendale precedente. Allega il file PPT esistente in Copilot: le slide generate rispettano automaticamente il tema grafico — senza copiare manualmente stili e colori.",
+      "detail": {
+        "steps": "1. Apri PowerPoint e attiva il pannello Copilot.\n2. Nel campo prompt, scrivi la tua richiesta di nuova presentazione.\n3. Prima di inviare, cerca l'opzione 'Allega file' o 'Usa come riferimento' nel pannello Copilot.\n4. Allega il file PPT esistente che ha il tema che vuoi replicare.\n5. Copilot genera la nuova presentazione applicando automaticamente tema, colori e font del file di riferimento.",
+        "prompts": [
+          "Crea una presentazione di 8 slide per la proposta cliente su [Argomento], usando il tema del file allegato.",
+          "Genera una presentazione trimestrale con i dati di questo mese, applicando il layout del deck allegato.",
+          "Crea una nuova presentazione per [Evento] con lo stesso stile grafico del file di riferimento che ho allegato."
+        ],
+        "tips": [
+          "Questa funzione è diversa dal Brand Kit aziendale: il Brand Kit usa gli asset globali configurati dall'admin, mentre il file allegato è un tuo deck specifico che scegli di volta in volta.",
+          "Funziona meglio con PPT ben strutturate: più il file di riferimento ha un tema coerente (colori, font, layout), più precisamente Copilot lo replica nelle nuove slide.",
+          "Utile per creare varianti dello stesso deck: allega la versione base e chiedi a Copilot di adattarla per diversi tipi di pubblico (management, tecnici, clienti)."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — Attach a PowerPoint file to use its theme (4 nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "GA 4 novembre 2026 nelle Release Notes ufficiali M365 Copilot. PowerPoint desktop e web."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 4 novembre 2026. PowerPoint desktop e web."
+      }
+    },
+    {
+      "id": "teams-ai-workflows",
+      "app": "Teams",
+      "cat": "c-teams",
+      "ico": "⚙️",
+      "name": "Teams: AI Workflows nell'app Workflows — prompt Copilot programmati a orario",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), l'<strong>app Workflows in Teams</strong> include gli <strong>AI Workflows</strong>: prompt Copilot che si eseguono automaticamente secondo un orario pianificato. Partendo da template predefiniti, puoi programmare attività ricorrenti — es. un riepilogo giornaliero dei messaggi, un aggiornamento settimanale delle metriche — senza doverle avviare manualmente. Disponibile su Windows e Mac. <strong>L'admin Teams deve abilitare l'app Workflows per il tenant.</strong>",
+      "example": "Ogni lunedì alle 8:00, un AI Workflow invia automaticamente in Teams un riepilogo delle attività aperte e le priorità della settimana — senza che tu debba avviarlo. Lo hai configurato una volta dal template 'Weekly kickoff' e da allora parte da solo.",
+      "detail": {
+        "steps": "1. In Teams, apri l'app Workflows dalla barra laterale (deve essere abilitata dall'admin).\n2. Cerca la sezione 'AI Workflows' all'interno dell'app Workflows.\n3. Sfoglia i template disponibili o crea un nuovo AI Workflow dal nulla.\n4. Configura il prompt Copilot, l'orario di esecuzione e le azioni da intraprendere con il risultato (es. inviare in un canale Teams).\n5. Attiva il workflow: da quel momento si esegue automaticamente secondo la programmazione impostata.",
+        "prompts": [
+          "Ogni lunedì mattina: riassumi i messaggi non letti del team [Nome Team] e invia il riepilogo nel canale Generale.",
+          "Ogni giovedì alle 17:00: controlla le metriche del progetto [Nome] e invia un aggiornamento di stato al responsabile.",
+          "Ogni giorno alle 9:00: elenca i task aperti assegnati a me in Planner con scadenza entro 48 ore."
+        ],
+        "tips": [
+          "⚠️ AI Workflows sono disabilitati per default: l'admin Teams deve abilitare l'app Workflows nelle impostazioni di gestione app del tenant prima che gli utenti possano usarli.",
+          "Parti dai template: i modelli predefiniti coprono i casi d'uso più comuni (morning briefing, aggiornamenti settimanali, check metriche). Personalizzali invece di partire da zero.",
+          "AI Workflows è diverso da Copilot Cowork: Cowork esegue task complessi multi-step con tu che approvi ogni azione; AI Workflows è per automazioni ricorrenti e programmate che non richiedono supervisione in tempo reale."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — AI Workflows in Workflows app (4 nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "GA 4 novembre 2026 nelle Release Notes ufficiali M365 Copilot. Teams Windows e Mac. Richiede app Workflows abilitata dall'admin."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 4 novembre 2026. Teams Windows e Mac. Richiede abilitazione app Workflows da parte dell'admin Teams."
+      }
+    },
+    {
+      "id": "cowork-edge-browser",
+      "app": "Copilot Cowork",
+      "cat": "c-chat",
+      "ico": "🌐",
+      "name": "Cowork naviga siti web con il tuo Edge: accede ai siti dove sei già connesso",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), <strong>Copilot Cowork</strong> può utilizzare il tuo <strong>browser Edge locale</strong> per i passaggi web di un task: naviga pagine, raccoglie informazioni, compila moduli e completa azioni su siti web — inclusi quelli dove sei già autenticato con il tuo account. Edge si apre in una scheda separata mentre tu segui il progresso nella finestra Cowork. Credenziali, cookie e token di sessione rimangono sul tuo dispositivo.",
+      "example": "Cowork deve raccogliere dati da un portale HR interno che richiede autenticazione aziendale. Poiché Edge ha già la sessione attiva, Cowork accede direttamente senza chiedere credenziali — tu approvi ogni azione e segui in tempo reale dalla finestra Cowork.",
+      "detail": {
+        "steps": "1. Avvia un task in Copilot Cowork che richiede l'accesso a siti web (es. 'cerca e compila questo modulo nel portale HR').\n2. Quando il task richiede un browser, Cowork chiede il tuo permesso per usare Edge.\n3. Edge si apre in una scheda separata: Cowork naviga automaticamente mentre tu segui il progresso.\n4. Se il sito richiede la tua approvazione o un input manuale, Cowork ti avvisa e mette in pausa.\n5. Puoi intervenire in qualsiasi momento: interrompi, prendi il controllo o dai nuove istruzioni.",
+        "prompts": [
+          "Accedi al portale HR, compila il modulo di richiesta permesso per il 20 novembre e invialo.",
+          "Vai sul sito del fornitore [Nome], cerca l'ultimo catalogo prodotti e scarica il PDF dei prezzi.",
+          "Visita la dashboard di analytics e cattura le metriche settimanali in un file Excel."
+        ],
+        "tips": [
+          "Privacy: le credenziali, i cookie e i token di sessione rimangono sul tuo dispositivo — Cowork usa Edge come se fossi tu a navigare, senza inviare le credenziali ai server Microsoft.",
+          "Hai sempre il controllo: Cowork mette in pausa e chiede la tua approvazione prima di ogni azione significativa (inviare un modulo, cliccare un pulsante critico). Non esegue mai azioni autonomamente senza notificartelo.",
+          "Utile per siti aziendali interni che richiedono SSO/autenticazione aziendale: poiché Edge ha già la sessione attiva, Cowork non ha bisogno di gestire le credenziali."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — Cowork can use local Edge browser for web steps (4 nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "GA 4 novembre 2026 nelle Release Notes ufficiali M365 Copilot. Richiede Microsoft Edge installato sul dispositivo."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 4 novembre 2026. Richiede Microsoft Edge sul dispositivo. Windows (Edge)."
+      }
+    },
+    {
+      "id": "copilot-agents-report",
+      "app": "Microsoft 365 Admin",
+      "cat": "c-other",
+      "ico": "📊",
+      "name": "Admin: report utilizzo agenti Copilot — dati separati per utenti con e senza licenza",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), l'<strong>interfaccia di amministrazione M365</strong> include un nuovo <strong>report di utilizzo degli agenti Copilot</strong>. I dati mostrano separatamente l'utilizzo da parte degli utenti con licenza Microsoft 365 Copilot a pagamento e quelli senza licenza — essenziale per identificare chi beneficia di più degli agenti e giustificare l'adozione delle licenze.",
+      "example": "L'IT Manager vuole sapere quanti utenti senza licenza usano gli agenti Copilot ogni mese. Apre il nuovo report in Admin Center e vede subito la divisione: utenti licenziati vs non licenziati per ogni agente — dati pronti per la valutazione del ROI.",
+      "detail": {
+        "steps": "1. Accedi all'interfaccia di amministrazione M365 (admin.microsoft.com) con ruolo Global Admin o Reports Reader.\n2. Vai su Report > Utilizzo Copilot oppure cerca 'Agent usage' nel menu Copilot.\n3. Nel nuovo report, trovi i dati di utilizzo degli agenti suddivisi per: utenti con licenza M365 Copilot a pagamento e utenti senza licenza.\n4. Usa i filtri per periodo, agente specifico e tipo di utente per analisi mirate.\n5. Esporta i dati per elaborazione in Power BI o Excel.",
+        "prompts": [],
+        "tips": [
+          "Il report distingue chiaramente tra utilizzo con licenza e senza licenza: utile per identificare i team che usano attivamente gli agenti senza licenza e che beneficerebbero di un upgrade.",
+          "Combina questo report con l'export de-identificato del Copilot Dashboard (feature copilot-analytics-export) per analisi più approfondite: il report agenti mostra chi usa cosa, l'export mostra la tendenza nel tempo.",
+          "Accesso richiede ruolo admin M365. I dati rispettano le impostazioni di privacy del tenant: se il tenant ha disabilitato i report de-identificati, i dati potrebbero essere aggregati."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — Agents usage report in Microsoft 365 admin center (4 nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "GA 4 novembre 2026 nelle Release Notes ufficiali M365 Copilot. Richiede ruolo admin M365."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 4 novembre 2026. M365 Admin Center. Richiede ruolo admin M365 (Global Admin o Reports Reader)."
       }
     }
   ],
@@ -3412,6 +3538,15 @@
       "tag": "GA — Copilot Chat · Skill · Progetti · Anticipazione Ignite",
       "cov": "Skill personalizzate in Copilot Chat (rollout novembre) · Progetti in Copilot Chat (rollout novembre) · Limiti fair-use per Copilot Chat senza licenza (attivi 2/9 nov) · Excel link navigazione celle · SharePoint list agent · Anticipazione Microsoft Ignite (17–20 nov)",
       "note": "Tre angoli principali: 1) Skill e Progetti in Chat — le funzioni più potenti di Cowork arrivano in Copilot Chat: chi non aveva accesso a Cowork le trova adesso nel contesto normale di lavoro. Focus: skill per standardizzare output aziendali, progetti per mantenere il contesto di lavori complessi. 2) Limiti fair-use — comunicare con chiarezza: chi ha la licenza M365 Copilot non cambia nulla; chi usa Copilot Chat senza licenza potrà vedere nuovi limiti su funzioni avanzate (Work mode, Researcher, Cowork) a partire da oggi per le grandi organizzazioni. 3) Microsoft Ignite 17–20 novembre: il principale evento Microsoft dell'anno — anticipare che ci saranno annunci su Copilot, agenti e roadmap 2027. Consigliare di seguire il blog ufficiale Microsoft durante l'evento. Tono: settimana di consolidamento con novità concrete + occhi puntati su Ignite la settimana successiva."
+    },
+    {
+      "w": "W33",
+      "d": "17–21 nov",
+      "hot": true,
+      "theme": "Microsoft Ignite 2026: annunci Copilot dal palco dell'evento più grande dell'anno",
+      "tag": "Microsoft Ignite · Preview · Annunci",
+      "cov": "Sintesi annunci M365 Copilot da Microsoft Ignite (17–20 nov) · PowerPoint con tema da PPT esistente · Teams AI Workflows · Cowork con Edge · Report agenti admin · Anticipazione roadmap 2027",
+      "note": "Settimana dell'evento più atteso dell'anno. Due angoli: 1) Riepilogo pratico degli annunci Copilot di Ignite — tradurre gli annunci tecnici in impatto concreto per l'utente business (niente keynote summary, solo 'cosa puoi fare da domani'). 2) Novità GA di questa settimana: PowerPoint con tema da file esistente, Teams AI Workflows, Cowork con Edge browser, nuovo report agenti per admin. Anticipare la roadmap 2027 se confermata da keynote. Tono: Ignite è il momento dell'anno in cui Microsoft mostra la direzione — presentarlo come 'cosa ci aspetta nei prossimi mesi', non come lista funzioni."
     }
   ]
 }
