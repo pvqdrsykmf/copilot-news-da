@@ -1,7 +1,7 @@
 {
   "meta": {
     "edition": "Febbraio – Giugno 2026",
-    "updated": "16 nov 2026",
+    "updated": "23 nov 2026",
     "alert": {
       "active": true,
       "text": "Dal 15 aprile 2026 Copilot non è più gratuito nelle app Office per molti utenti. Cerca la scheda \"Copilot sparisce da Word, Excel e PowerPoint\" per capire se sei coinvolto."
@@ -2734,9 +2734,9 @@
       "app": "Microsoft Copilot",
       "cat": "c-chat",
       "ico": "🏠",
-      "name": "La nuova app Copilot: Home, Code e Autopilot in anteprima",
-      "st": "soon",
-      "isNew": false,
+      "name": "La nuova app Copilot: Home GA, Code e Autopilot in rollout",
+      "st": "avail",
+      "isNew": true,
       "impact": "Microsoft ha annunciato il <strong>25 settembre 2026</strong> una <strong>nuova esperienza per l'app Copilot</strong> con tre aree distinte: <strong>Home</strong> (dashboard personale con accesso rapido a task, file e continuazioni conversazioni), <strong>Code</strong> (ambiente di sviluppo AI-first con suggerimenti contestuali, debug e generazione di codice), e <strong>Autopilot</strong> (modalità agente autonomo che esegue task complessi multi-step in background). La nuova app è in anteprima e si affianca a Copilot Cowork come esperienza avanzata per utenti power.",
       "example": "Apri l'app Copilot e trovi in Home tutte le conversazioni e i file su cui stavi lavorando. Passi a Code per far correggere un errore in uno script Python: Copilot spiega il bug e propone la fix. Avvii Autopilot per una ricerca di mercato che richiede ore: torni quando è pronto.",
       "detail": {
@@ -2758,8 +2758,10 @@
         "note": "Annuncio Microsoft Blog 25 settembre 2026. Nuova app Copilot in anteprima con Home, Code e Autopilot."
       },
       "rollout": {
-        "stage": "preview",
-        "note": "Preview annunciata il 25 settembre 2026. Rollout progressivo su Windows, iOS e Android. GA non ancora annunciata."
+        "stage": "ga",
+        "note": "Home GA dal 17 novembre 2026 (Microsoft Ignite). Code e Autopilot in rollout Frontier.",
+        "changedFrom": "preview",
+        "changedOn": "23 nov 2026"
       }
     },
     {
@@ -3128,7 +3130,7 @@
       "ico": "📎",
       "name": "PowerPoint: Copilot applica il tema di una presentazione esistente a una nuova",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), quando crei una presentazione con Copilot in PowerPoint puoi <strong>allegare una PPT esistente</strong> come riferimento: Copilot applica automaticamente il suo tema, la palette colori e i font alla nuova presentazione. Utile quando hai già un deck con il tuo stile e vuoi mantenere la coerenza visiva nelle nuove slide generate.",
       "example": "Vuoi creare una nuova presentazione commerciale con lo stesso look del tuo deck aziendale precedente. Allega il file PPT esistente in Copilot: le slide generate rispettano automaticamente il tema grafico — senza copiare manualmente stili e colori.",
       "detail": {
@@ -3161,7 +3163,7 @@
       "ico": "⚙️",
       "name": "Teams: AI Workflows nell'app Workflows — prompt Copilot programmati a orario",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), l'<strong>app Workflows in Teams</strong> include gli <strong>AI Workflows</strong>: prompt Copilot che si eseguono automaticamente secondo un orario pianificato. Partendo da template predefiniti, puoi programmare attività ricorrenti — es. un riepilogo giornaliero dei messaggi, un aggiornamento settimanale delle metriche — senza doverle avviare manualmente. Disponibile su Windows e Mac. <strong>L'admin Teams deve abilitare l'app Workflows per il tenant.</strong>",
       "example": "Ogni lunedì alle 8:00, un AI Workflow invia automaticamente in Teams un riepilogo delle attività aperte e le priorità della settimana — senza che tu debba avviarlo. Lo hai configurato una volta dal template 'Weekly kickoff' e da allora parte da solo.",
       "detail": {
@@ -3194,7 +3196,7 @@
       "ico": "🌐",
       "name": "Cowork naviga siti web con il tuo Edge: accede ai siti dove sei già connesso",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), <strong>Copilot Cowork</strong> può utilizzare il tuo <strong>browser Edge locale</strong> per i passaggi web di un task: naviga pagine, raccoglie informazioni, compila moduli e completa azioni su siti web — inclusi quelli dove sei già autenticato con il tuo account. Edge si apre in una scheda separata mentre tu segui il progresso nella finestra Cowork. Credenziali, cookie e token di sessione rimangono sul tuo dispositivo.",
       "example": "Cowork deve raccogliere dati da un portale HR interno che richiede autenticazione aziendale. Poiché Edge ha già la sessione attiva, Cowork accede direttamente senza chiedere credenziali — tu approvi ogni azione e segui in tempo reale dalla finestra Cowork.",
       "detail": {
@@ -3227,7 +3229,7 @@
       "ico": "📊",
       "name": "Admin: report utilizzo agenti Copilot — dati separati per utenti con e senza licenza",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes 4 nov</strong>), l'<strong>interfaccia di amministrazione M365</strong> include un nuovo <strong>report di utilizzo degli agenti Copilot</strong>. I dati mostrano separatamente l'utilizzo da parte degli utenti con licenza Microsoft 365 Copilot a pagamento e quelli senza licenza — essenziale per identificare chi beneficia di più degli agenti e giustificare l'adozione delle licenze.",
       "example": "L'IT Manager vuole sapere quanti utenti senza licenza usano gli agenti Copilot ogni mese. Apre il nuovo report in Admin Center e vede subito la divisione: utenti licenziati vs non licenziati per ogni agente — dati pronti per la valutazione del ROI.",
       "detail": {
@@ -3247,6 +3249,167 @@
       "rollout": {
         "stage": "ga",
         "note": "GA 4 novembre 2026. M365 Admin Center. Richiede ruolo admin M365 (Global Admin o Reports Reader)."
+      }
+    },
+    {
+      "id": "teams-voice-enrollment",
+      "app": "Teams",
+      "cat": "c-teams",
+      "ico": "🎤",
+      "name": "Teams: registrazione vocale express — trascrizioni con nomi reali nelle riunioni",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes 17 nov</strong>), <strong>Teams</strong> introduce la <strong>registrazione vocale express</strong>: in pochi secondi registri la tua voce nell'app e Copilot identifica automaticamente chi ha detto cosa nelle trascrizioni delle riunioni. Le trascrizioni passano da 'Relatore 1' a nomi reali, rendendo i recap di Copilot molto più accurati e leggibili.",
+      "example": "Dopo aver registrato il tuo profilo vocale in Teams, ogni volta che parli in una riunione Copilot ti riconosce e attribuisce le tue parole al tuo nome nella trascrizione — non più 'Relatore 2' ma il tuo nome cognome. Il recap finale mostra chi ha detto cosa con precisione.",
+      "detail": {
+        "steps": "1. Apri l'app Teams su Windows o Mac.\n2. Vai in Impostazioni → Riconoscimento vocale (o Profilo vocale).\n3. Segui le istruzioni per la registrazione express: leggi le frasi proposte (richiede circa 1-2 minuti).\n4. Da quel momento, in ogni riunione con trascrizione e Copilot attivi, il tuo nome apparirà nella trascrizione invece di 'Relatore X'.\n5. Puoi eliminare il profilo vocale in qualsiasi momento dalle impostazioni Teams.",
+        "prompts": [
+          "Dopo la riunione: chi ha sollevato il punto sull'approvvigionamento? Quali erano i suoi argomenti principali?",
+          "Riepilogo della riunione: cosa ha detto [Nome] riguardo alle scadenze di progetto?",
+          "Elenca tutti i task assegnati a [Nome] durante la call e le relative scadenze."
+        ],
+        "tips": [
+          "La registrazione vocale è opzionale e basata sul consenso: nessuno viene registrato automaticamente senza aver fatto l'enrollment. I dati vocali restano nel tuo tenant Microsoft 365.",
+          "Il riconoscimento funziona nelle riunioni Teams con trascrizione abilitata — assicurati che la trascrizione sia attiva (Altre opzioni → Avvia trascrizione) per beneficiare dell'identificazione vocale.",
+          "Utile soprattutto per team con molte riunioni ricorrenti: il recap di Copilot con nomi reali invece di 'Relatore X' rende molto più facile assegnare follow-up e azioni."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — Express voice enrollment in Teams (17 nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "GA 17 novembre 2026 nelle Release Notes ufficiali M365 Copilot. Teams Windows e Mac."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 17 novembre 2026. Teams Windows e Mac."
+      }
+    },
+    {
+      "id": "admin-sp-sources",
+      "app": "Microsoft 365 Admin",
+      "cat": "c-other",
+      "ico": "🗂️",
+      "name": "Admin: fino a 100 fonti SharePoint autorevoli per personalizzare Copilot",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes 17 nov</strong>), gli amministratori M365 possono definire fino a <strong>100 fonti SharePoint autorevoli</strong> (in precedenza il limite era 10) che Copilot usa come base prioritaria per le risposte. Più fonti aziendali = risposte Copilot più accurate e allineate al contenuto ufficiale del tuo tenant.",
+      "example": "L'admin IT configura 50 siti SharePoint — manuali HR, procedure qualità, wiki tecnici, archivi contratti — come fonti autorevoli. Copilot prioritizza questi contenuti quando risponde a domande aziendali, riducendo il rischio di usare documenti obsoleti o non ufficiali.",
+      "detail": {
+        "steps": "1. Accedi all'interfaccia admin M365 (admin.microsoft.com) con ruolo Global Admin.\n2. Vai su Impostazioni → Microsoft 365 Copilot → Fonti di dati (o cerca 'authoritative sources' nel pannello Copilot).\n3. Aggiungi fino a 100 URL di siti SharePoint che vuoi rendere fonti autorevoli per Copilot.\n4. Salva la configurazione: Copilot inizierà a priorizzare questi siti nelle risposte entro 24-48 ore.\n5. Monitora l'efficacia nel Copilot Dashboard: le domande risolte con contenuti delle fonti autorevoli dovrebbero aumentare.",
+        "prompts": [],
+        "tips": [
+          "Parti dalle fonti più usate: wiki aziendali, intranet HR, procedure operative standard e archivi contratti sono i candidati ideali. Non serve aggiungere tutti i siti subito.",
+          "Le fonti autorevoli non escludono gli altri contenuti del tenant: Copilot le prioritizza, ma può ancora usare altri documenti se quelli autorevoli non coprono la domanda.",
+          "Revisiona le fonti ogni trimestre: siti SharePoint obsoleti o poco aggiornati come fonti autorevoli peggiorano la qualità delle risposte. Mantieni aggiornato l'elenco."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — 100 SharePoint authoritative sources (17 nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "GA 17 novembre 2026 nelle Release Notes ufficiali M365 Copilot. Limite aumentato da 10 a 100 fonti."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 17 novembre 2026. M365 Admin Center. Richiede ruolo Global Admin."
+      }
+    },
+    {
+      "id": "copilot-app-office",
+      "app": "Microsoft Copilot",
+      "cat": "c-chat",
+      "ico": "📱",
+      "name": "App Copilot: apri e lavora sui file Word, Excel e PowerPoint direttamente nell'app",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da <strong>Microsoft Ignite del 17 novembre 2026</strong>, l'<strong>app Microsoft Copilot</strong> (Windows, iOS, Android) integra le <strong>app Office — Word, Excel e PowerPoint</strong> — direttamente al suo interno. Puoi aprire, creare e modificare documenti Office senza passare alle app separate: Copilot è sempre affiancato al documento, pronto ad aiutare con modifiche, analisi e generazione di contenuti in un'unica interfaccia.",
+      "example": "Sei in mobilità con solo l'app Copilot sul tuo telefono. Apri un file Word dal OneDrive direttamente in Copilot, chiedi di riassumere e aggiornare la sezione introduttiva — Copilot modifica il documento mentre sei in viaggio, tutto senza aprire l'app Word separata.",
+      "detail": {
+        "steps": "1. Aggiorna l'app Microsoft Copilot all'ultima versione su Windows, iOS o Android.\n2. Dall'app Copilot, cerca il menu File o la sezione OneDrive per accedere ai tuoi documenti.\n3. Apri un file Word, Excel o PowerPoint: si apre nell'editor integrato con Copilot sempre affiancato.\n4. Usa Copilot per modificare, riassumere, generare contenuti o fare domande sul documento aperto.\n5. Salva le modifiche: il file si aggiorna in OneDrive/SharePoint come con le app native.",
+        "prompts": [
+          "In Word: riscrivi questa sezione in modo più conciso e professionale, mantenendo i dati numerici.",
+          "In Excel: analizza questa tabella e dimmi quali sono i tre prodotti con il margine più alto nell'ultimo trimestre.",
+          "In PowerPoint: aggiungi una slide di riepilogo finale con i 5 punti chiave della presentazione."
+        ],
+        "tips": [
+          "La funzione è pensata per chi lavora in mobilità o vuole un'unica app: se lavori prevalentemente su desktop con Office installato, le app native (Word, Excel, PPT) offrono funzioni più complete.",
+          "I file si sincronizzano normalmente con OneDrive: le modifiche fatte nell'app Copilot sono visibili nelle app Office native e viceversa — non ci sono file separati.",
+          "⚠️ Non tutte le funzioni avanzate di Office (macro, formule complesse, plug-in) sono disponibili nell'editor integrato in Copilot. Per lavori complessi, usa le app Office dedicate."
+        ]
+      },
+      "source": {
+        "label": "Microsoft Copilot Blog — Copilot at Microsoft Ignite 2026 (17 nov 2026)",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/copilot-at-microsoft-ignite-2026/4572226",
+        "note": "GA 17 novembre 2026 (Microsoft Ignite). App Microsoft Copilot su Windows, iOS e Android."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 17 novembre 2026 (Microsoft Ignite). App Copilot su Windows, iOS e Android."
+      }
+    },
+    {
+      "id": "claude-fable52",
+      "app": "Copilot Chat",
+      "cat": "c-chat",
+      "ico": "🤖",
+      "name": "Modello Claude Fable 5.2 disponibile in Copilot Chat (sostituisce Fable 5.1)",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Release Notes</strong>), <strong>Claude Fable 5.2</strong> di Anthropic sostituisce il modello Fable 5.1 nel selettore modelli di Copilot Chat. Fable 5.2 porta miglioramenti nella comprensione del contesto lungo, nel ragionamento e nella qualità del testo rispetto alla versione precedente. Selezionabile manualmente nel selettore modelli di Copilot Chat.",
+      "example": "In Copilot Chat, fai clic sul selettore modelli in alto → scegli 'Claude Fable 5.2'. Ora usi il modello aggiornato di Anthropic: testi più naturali, ragionamenti più precisi e migliore gestione di documenti lunghi rispetto a Fable 5.1.",
+      "detail": {
+        "steps": "1. Apri Copilot Chat (copilot.microsoft.com o app M365 Copilot).\n2. Nella barra superiore, cerca il selettore modelli (icona con il nome del modello corrente).\n3. Seleziona 'Claude Fable 5.2' dall'elenco dei modelli disponibili.\n4. Inizia la tua conversazione: Fable 5.2 è attivo per la sessione corrente.\n5. Puoi cambiare modello in qualsiasi momento — ogni conversazione può usare un modello diverso.",
+        "prompts": [
+          "Analizza questo documento e identifica i tre rischi principali con relative mitigazioni proposte.",
+          "Scrivi una proposta commerciale completa per [Cliente] includendo analisi del contesto, soluzione proposta, ROI atteso e prossimi passi.",
+          "Confronta questi due contratti e dimmi le principali differenze nelle clausole di responsabilità e nelle condizioni di pagamento."
+        ],
+        "tips": [
+          "Fable 5.2 eccelle in testi lunghi e ragionamenti complessi: ideale per analisi documentali approfondite, contratti, report tecnici e contenuti che richiedono coerenza su tanti paragrafi.",
+          "Il selettore modelli è disponibile solo nelle sessioni di Copilot Chat — non in Copilot integrato nelle app Office (Word, Excel, PPT) dove il modello è scelto automaticamente.",
+          "Fable 5.2 sostituisce Fable 5.1 come opzione Anthropic nel selettore. Se hai preferenze salvate su Fable 5.1, aggiornale manualmente a Fable 5.2 per la versione più recente."
+        ]
+      },
+      "source": {
+        "label": "M365 Copilot Release Notes — Claude Fable 5.2 replaces Fable 5.1 (nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "Aggiornamento novembre 2026 nelle Release Notes ufficiali M365 Copilot. Claude Fable 5.2 di Anthropic."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA novembre 2026. Disponibile nel selettore modelli di Copilot Chat."
+      }
+    },
+    {
+      "id": "cowork-onenote",
+      "app": "Copilot Cowork",
+      "cat": "c-chat",
+      "ico": "📓",
+      "name": "Cowork può scrivere e aggiornare i tuoi notebook OneNote",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da novembre 2026 (<strong>Cowork What's New</strong>), <strong>Copilot Cowork</strong> supporta <strong>OneNote</strong> come destinazione per i task: può creare nuove sezioni e pagine, aggiungere note, strutturare informazioni e aggiornare notebook esistenti. Ideale per chi usa OneNote come hub di note per riunioni, progetti e ricerche.",
+      "example": "Hai un notebook OneNote 'Progetto X' con una sezione 'Riunioni'. Avvii Cowork: 'Dopo la call di stamattina, aggiungi una nuova pagina nella sezione Riunioni con i punti chiave e i task assegnati'. Cowork legge la trascrizione Teams e scrive direttamente nel notebook — senza copiare a mano.",
+      "detail": {
+        "steps": "1. Avvia un task in Copilot Cowork specificando OneNote come destinazione (es. 'aggiungi in OneNote...' o 'crea una pagina nel mio notebook...').\n2. Al primo accesso a OneNote, Cowork chiede il tuo consenso per accedere ai notebook.\n3. Specifica il notebook e la sezione di destinazione nella descrizione del task.\n4. Cowork crea o aggiorna il contenuto OneNote: puoi seguire l'avanzamento nella finestra Cowork.\n5. Apri OneNote per verificare il risultato: tutto rimane modificabile come un'ordinaria nota.",
+        "prompts": [
+          "Crea una nuova pagina nel notebook [Nome Notebook], sezione [Nome Sezione], con i punti chiave e le decisioni della riunione di oggi.",
+          "Aggiorna la pagina 'Stato progetto' nel mio notebook OneNote con le metriche di questa settimana da questo file Excel.",
+          "Leggi i file allegati e crea una sintesi strutturata nel mio notebook OneNote sotto la sezione Ricerche."
+        ],
+        "tips": [
+          "Cowork mantiene il formato di OneNote: usa titoli, elenchi puntati e tabelle nativi — il risultato è direttamente modificabile come ogni altra nota.",
+          "Utile per chi porta le note di riunione in OneNote: invece di copiare dal recap Teams, Cowork compila la pagina automaticamente in base a trascrizione e agenda.",
+          "Verifica sempre il contenuto scritto da Cowork: le note vengono create subito e sono visibili a chiunque abbia accesso al notebook condiviso."
+        ]
+      },
+      "source": {
+        "label": "Copilot Cowork What's New — OneNote support (nov 2026)",
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new",
+        "note": "Aggiornamento novembre 2026 nella pagina What's New ufficiale di Copilot Cowork."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA novembre 2026. Copilot Cowork con supporto OneNote."
       }
     }
   ],
@@ -3547,6 +3710,15 @@
       "tag": "Microsoft Ignite · Preview · Annunci",
       "cov": "Sintesi annunci M365 Copilot da Microsoft Ignite (17–20 nov) · PowerPoint con tema da PPT esistente · Teams AI Workflows · Cowork con Edge · Report agenti admin · Anticipazione roadmap 2027",
       "note": "Settimana dell'evento più atteso dell'anno. Due angoli: 1) Riepilogo pratico degli annunci Copilot di Ignite — tradurre gli annunci tecnici in impatto concreto per l'utente business (niente keynote summary, solo 'cosa puoi fare da domani'). 2) Novità GA di questa settimana: PowerPoint con tema da file esistente, Teams AI Workflows, Cowork con Edge browser, nuovo report agenti per admin. Anticipare la roadmap 2027 se confermata da keynote. Tono: Ignite è il momento dell'anno in cui Microsoft mostra la direzione — presentarlo come 'cosa ci aspetta nei prossimi mesi', non come lista funzioni."
+    },
+    {
+      "w": "W34",
+      "d": "24–28 nov",
+      "hot": true,
+      "theme": "Dopo Ignite: Home GA, Fable 5.2 e il nuovo Cowork con OneNote",
+      "tag": "GA — Copilot App · Modelli AI · Cowork",
+      "cov": "Copilot Home GA (da Ignite) · Claude Fable 5.2 nel selettore modelli · Cowork con OneNote · App Copilot: file Office integrati · Teams: registrazione vocale express · Admin: 100 fonti SharePoint autorevoli",
+      "note": "Post-Ignite: dalla promessa alla disponibilità. 1) Copilot Home GA — l'homepage personale di Copilot per tutti gli utenti M365 Copilot: accesso rapido a file recenti, task e conversazioni. Code e Autopilot ancora in rollout Frontier. 2) Claude Fable 5.2 — il nuovo modello Anthropic nel selettore di Copilot Chat: quando usarlo rispetto a GPT o Fable 5.1. 3) Cowork con OneNote — i task Cowork possono ora scrivere direttamente in OneNote: use case per note di riunione, documenti di progetto. 4) App Copilot con file Office — apri e lavora su Word, Excel e PPT direttamente nell'app Copilot senza passare per le app separate. 5) Teams voice enrollment e admin SP sources — funzioni GA da Ignite per chi fa admin e riunioni frequenti. Tono: da annunci Ignite a funzioni disponibili — messaggi pratici 'puoi già usarlo'."
     }
   ]
 }
