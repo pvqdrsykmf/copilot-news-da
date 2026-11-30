@@ -1,7 +1,7 @@
 {
   "meta": {
     "edition": "Febbraio – Giugno 2026",
-    "updated": "23 nov 2026",
+    "updated": "30 nov 2026",
     "alert": {
       "active": true,
       "text": "Dal 15 aprile 2026 Copilot non è più gratuito nelle app Office per molti utenti. Cerca la scheda \"Copilot sparisce da Word, Excel e PowerPoint\" per capire se sei coinvolto."
@@ -2736,7 +2736,7 @@
       "ico": "🏠",
       "name": "La nuova app Copilot: Home GA, Code e Autopilot in rollout",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Microsoft ha annunciato il <strong>25 settembre 2026</strong> una <strong>nuova esperienza per l'app Copilot</strong> con tre aree distinte: <strong>Home</strong> (dashboard personale con accesso rapido a task, file e continuazioni conversazioni), <strong>Code</strong> (ambiente di sviluppo AI-first con suggerimenti contestuali, debug e generazione di codice), e <strong>Autopilot</strong> (modalità agente autonomo che esegue task complessi multi-step in background). La nuova app è in anteprima e si affianca a Copilot Cowork come esperienza avanzata per utenti power.",
       "example": "Apri l'app Copilot e trovi in Home tutte le conversazioni e i file su cui stavi lavorando. Passi a Code per far correggere un errore in uno script Python: Copilot spiega il bug e propone la fix. Avvii Autopilot per una ricerca di mercato che richiede ore: torni quando è pronto.",
       "detail": {
@@ -2759,9 +2759,7 @@
       },
       "rollout": {
         "stage": "ga",
-        "note": "Home GA dal 17 novembre 2026 (Microsoft Ignite). Code e Autopilot in rollout Frontier.",
-        "changedFrom": "preview",
-        "changedOn": "23 nov 2026"
+        "note": "Home GA dal 17 novembre 2026 (Microsoft Ignite). Code e Autopilot in rollout Frontier."
       }
     },
     {
@@ -3258,7 +3256,7 @@
       "ico": "🎤",
       "name": "Teams: registrazione vocale express — trascrizioni con nomi reali nelle riunioni",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes 17 nov</strong>), <strong>Teams</strong> introduce la <strong>registrazione vocale express</strong>: in pochi secondi registri la tua voce nell'app e Copilot identifica automaticamente chi ha detto cosa nelle trascrizioni delle riunioni. Le trascrizioni passano da 'Relatore 1' a nomi reali, rendendo i recap di Copilot molto più accurati e leggibili.",
       "example": "Dopo aver registrato il tuo profilo vocale in Teams, ogni volta che parli in una riunione Copilot ti riconosce e attribuisce le tue parole al tuo nome nella trascrizione — non più 'Relatore 2' ma il tuo nome cognome. Il recap finale mostra chi ha detto cosa con precisione.",
       "detail": {
@@ -3291,7 +3289,7 @@
       "ico": "🗂️",
       "name": "Admin: fino a 100 fonti SharePoint autorevoli per personalizzare Copilot",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes 17 nov</strong>), gli amministratori M365 possono definire fino a <strong>100 fonti SharePoint autorevoli</strong> (in precedenza il limite era 10) che Copilot usa come base prioritaria per le risposte. Più fonti aziendali = risposte Copilot più accurate e allineate al contenuto ufficiale del tuo tenant.",
       "example": "L'admin IT configura 50 siti SharePoint — manuali HR, procedure qualità, wiki tecnici, archivi contratti — come fonti autorevoli. Copilot prioritizza questi contenuti quando risponde a domande aziendali, riducendo il rischio di usare documenti obsoleti o non ufficiali.",
       "detail": {
@@ -3320,7 +3318,7 @@
       "ico": "📱",
       "name": "App Copilot: apri e lavora sui file Word, Excel e PowerPoint direttamente nell'app",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da <strong>Microsoft Ignite del 17 novembre 2026</strong>, l'<strong>app Microsoft Copilot</strong> (Windows, iOS, Android) integra le <strong>app Office — Word, Excel e PowerPoint</strong> — direttamente al suo interno. Puoi aprire, creare e modificare documenti Office senza passare alle app separate: Copilot è sempre affiancato al documento, pronto ad aiutare con modifiche, analisi e generazione di contenuti in un'unica interfaccia.",
       "example": "Sei in mobilità con solo l'app Copilot sul tuo telefono. Apri un file Word dal OneDrive direttamente in Copilot, chiedi di riassumere e aggiornare la sezione introduttiva — Copilot modifica il documento mentre sei in viaggio, tutto senza aprire l'app Word separata.",
       "detail": {
@@ -3353,7 +3351,7 @@
       "ico": "🤖",
       "name": "Modello Claude Fable 5.2 disponibile in Copilot Chat (sostituisce Fable 5.1)",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Release Notes</strong>), <strong>Claude Fable 5.2</strong> di Anthropic sostituisce il modello Fable 5.1 nel selettore modelli di Copilot Chat. Fable 5.2 porta miglioramenti nella comprensione del contesto lungo, nel ragionamento e nella qualità del testo rispetto alla versione precedente. Selezionabile manualmente nel selettore modelli di Copilot Chat.",
       "example": "In Copilot Chat, fai clic sul selettore modelli in alto → scegli 'Claude Fable 5.2'. Ora usi il modello aggiornato di Anthropic: testi più naturali, ragionamenti più precisi e migliore gestione di documenti lunghi rispetto a Fable 5.1.",
       "detail": {
@@ -3386,7 +3384,7 @@
       "ico": "📓",
       "name": "Cowork può scrivere e aggiornare i tuoi notebook OneNote",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da novembre 2026 (<strong>Cowork What's New</strong>), <strong>Copilot Cowork</strong> supporta <strong>OneNote</strong> come destinazione per i task: può creare nuove sezioni e pagine, aggiungere note, strutturare informazioni e aggiornare notebook esistenti. Ideale per chi usa OneNote come hub di note per riunioni, progetti e ricerche.",
       "example": "Hai un notebook OneNote 'Progetto X' con una sezione 'Riunioni'. Avvii Cowork: 'Dopo la call di stamattina, aggiungi una nuova pagina nella sezione Riunioni con i punti chiave e i task assegnati'. Cowork legge la trascrizione Teams e scrive direttamente nel notebook — senza copiare a mano.",
       "detail": {
@@ -3410,6 +3408,39 @@
       "rollout": {
         "stage": "ga",
         "note": "GA novembre 2026. Copilot Cowork con supporto OneNote."
+      }
+    },
+    {
+      "id": "models-nov26",
+      "app": "Microsoft 365 Copilot",
+      "cat": "c-chat",
+      "ico": "🧠",
+      "name": "GPT-6.2 Sol e GPT-6.2 Astra disponibili in Microsoft Copilot",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da <strong>20 novembre 2026</strong>, <strong>GPT-6.2 Sol</strong> e <strong>GPT-6.2 Astra</strong> di OpenAI sono disponibili nel selettore modelli di Microsoft Copilot. GPT-6.2 Sol è ottimizzato per velocità nelle attività quotidiane; GPT-6.2 Astra per ragionamento complesso e task multi-step di lunga durata. Entrambi aggiornano le versioni GPT-6 precedenti con miglioramenti significativi in qualità e performance.",
+      "example": "In Copilot Chat, apri il selettore modelli → sezione GPT. Scegli GPT-6.2 Sol per bozze rapide e riassunti, o GPT-6.2 Astra per analisi approfondite e ricerche complesse. Puoi confrontare le risposte dei due modelli con lo stesso prompt per capire quale si adatta meglio al tuo caso d'uso.",
+      "detail": {
+        "steps": "1. Apri Copilot Chat (chat.microsoft365.com o app Copilot) oppure Copilot Cowork.\n2. Clicca sul selettore modelli nella casella prompt.\n3. Nella sezione GPT seleziona 'GPT-6.2 Sol' per task veloci o 'GPT-6.2 Astra' per analisi complesse.\n4. Per task quotidiani (email, bozze, riassunti): usa Sol — veloce ed efficiente.\n5. Per ricerche approfondite, ragionamento multi-step o agenti complessi: usa Astra.",
+        "prompts": [
+          "Con GPT-6.2 Sol: riassumi questo documento in 5 punti chiave — [incolla testo].",
+          "Con GPT-6.2 Astra: analizza il contesto di mercato di [settore], identifica i 3 trend principali e proponi 2 opportunità strategiche con argomentazione.",
+          "Confronto modelli: genera due versioni dello stesso executive summary con Sol e Astra — quale è più adatta per il pubblico dirigenziale?"
+        ],
+        "tips": [
+          "GPT-6.2 Sol è la scelta quotidiana: risposta rapida, buona qualità per task standard (email, riassunti, bozze). GPT-6.2 Astra è da riservarsi per i task più complessi — consuma Copilot Credits (UBB).",
+          "Le versioni 6.2 aggiornano GPT-6 Sol e GPT-6 Astra (disponibili da settembre 2026): aspettati miglioramenti nella precisione e nella gestione dei documenti lunghi.",
+          "⚠️ EU/EFTA/UK: verifica con il tuo admin che i modelli OpenAI siano abilitati nel tenant e che il trattamento dei dati sia conforme al tuo Data Boundary EU."
+        ]
+      },
+      "source": {
+        "label": "TechCommunity M365 Copilot Blog — Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+        "url": "https://techcommunity.microsoft.com/category/microsoft-copilot/blog/microsoft-copilot-blog",
+        "note": "Disponibili da 20 novembre 2026 nel selettore modelli di Copilot Chat e Cowork."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 20 novembre 2026. Disponibili in Copilot Chat e Cowork nel selettore modelli."
       }
     }
   ],
@@ -3719,6 +3750,15 @@
       "tag": "GA — Copilot App · Modelli AI · Cowork",
       "cov": "Copilot Home GA (da Ignite) · Claude Fable 5.2 nel selettore modelli · Cowork con OneNote · App Copilot: file Office integrati · Teams: registrazione vocale express · Admin: 100 fonti SharePoint autorevoli",
       "note": "Post-Ignite: dalla promessa alla disponibilità. 1) Copilot Home GA — l'homepage personale di Copilot per tutti gli utenti M365 Copilot: accesso rapido a file recenti, task e conversazioni. Code e Autopilot ancora in rollout Frontier. 2) Claude Fable 5.2 — il nuovo modello Anthropic nel selettore di Copilot Chat: quando usarlo rispetto a GPT o Fable 5.1. 3) Cowork con OneNote — i task Cowork possono ora scrivere direttamente in OneNote: use case per note di riunione, documenti di progetto. 4) App Copilot con file Office — apri e lavora su Word, Excel e PPT direttamente nell'app Copilot senza passare per le app separate. 5) Teams voice enrollment e admin SP sources — funzioni GA da Ignite per chi fa admin e riunioni frequenti. Tono: da annunci Ignite a funzioni disponibili — messaggi pratici 'puoi già usarlo'."
+    },
+    {
+      "w": "W35",
+      "d": "1–5 dic",
+      "hot": false,
+      "theme": "GPT-6.2 Sol e Astra: i nuovi modelli OpenAI per il lavoro quotidiano e il ragionamento avanzato",
+      "tag": "Modelli AI · Aggiornamenti post-Ignite",
+      "cov": "GPT-6.2 Sol e GPT-6.2 Astra GA (20 nov) · Guida al selettore modelli: Sol vs Astra vs Claude Fable 5.2 vs Opus 5.5 · Riepilogo novità operative di novembre",
+      "note": "Settimana di consolidamento post-Ignite. Due angoli: 1) Nuovi modelli GPT-6.2 — Sol (velocità per task quotidiani) e Astra (ragionamento per analisi complesse): spiegare la differenza pratica con esempi concreti, quando scegliere l'uno o l'altro. 2) Guida pratica al selettore modelli — matrix completa: Sol per email/bozze/riassunti, Astra per analisi/agenti/ricerche, Fable 5.2 per creatività/marketing/narrativa, Opus 5.5 per ragionamento approfondito. Riepilogare le funzioni GA di novembre che vale la pena provare subito: Teams voice enrollment, Admin SP sources, app Copilot con file Office integrati. Tono: dicembre è il mese del consolidamento — aiutare a scegliere gli strumenti giusti per ogni situazione."
     }
   ]
 }
