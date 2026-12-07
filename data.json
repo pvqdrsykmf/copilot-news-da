@@ -1,7 +1,7 @@
 {
   "meta": {
     "edition": "Febbraio – Giugno 2026",
-    "updated": "30 nov 2026",
+    "updated": "7 dic 2026",
     "alert": {
       "active": true,
       "text": "Dal 15 aprile 2026 Copilot non è più gratuito nelle app Office per molti utenti. Cerca la scheda \"Copilot sparisce da Word, Excel e PowerPoint\" per capire se sei coinvolto."
@@ -3417,7 +3417,7 @@
       "ico": "🧠",
       "name": "GPT-6.2 Sol e GPT-6.2 Astra disponibili in Microsoft Copilot",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da <strong>20 novembre 2026</strong>, <strong>GPT-6.2 Sol</strong> e <strong>GPT-6.2 Astra</strong> di OpenAI sono disponibili nel selettore modelli di Microsoft Copilot. GPT-6.2 Sol è ottimizzato per velocità nelle attività quotidiane; GPT-6.2 Astra per ragionamento complesso e task multi-step di lunga durata. Entrambi aggiornano le versioni GPT-6 precedenti con miglioramenti significativi in qualità e performance.",
       "example": "In Copilot Chat, apri il selettore modelli → sezione GPT. Scegli GPT-6.2 Sol per bozze rapide e riassunti, o GPT-6.2 Astra per analisi approfondite e ricerche complesse. Puoi confrontare le risposte dei due modelli con lo stesso prompt per capire quale si adatta meglio al tuo caso d'uso.",
       "detail": {
@@ -3441,6 +3441,105 @@
       "rollout": {
         "stage": "ga",
         "note": "GA 20 novembre 2026. Disponibili in Copilot Chat e Cowork nel selettore modelli."
+      }
+    },
+    {
+      "id": "sp-copilot-dec26",
+      "app": "SharePoint",
+      "cat": "c-other",
+      "ico": "📄",
+      "name": "SharePoint Copilot dicembre 2026: PDF, moduli interattivi e dashboard come vista",
+      "st": "avail",
+      "isNew": true,
+      "impact": "L'aggiornamento <strong>dicembre 2026 di Copilot in SharePoint</strong> porta cinque novità principali: <strong>creazione PDF</strong> (Copilot compone testo, tabelle, immagini e link in un PDF finito), <strong>moduli interattivi su liste e raccolte</strong> (Copilot costruisce un modulo guidato su qualsiasi lista SharePoint), <strong>dashboard live come vista salvata</strong>, <strong>report interattivi avanzati</strong> e una <strong>galleria prompt in OneDrive</strong>. Quando la richiesta è ambigua, Copilot si ferma e pone domande di chiarimento prima di procedere.",
+      "example": "Hai una lista SharePoint con i tuoi fornitori. Chiedi a Copilot di 'creare un modulo di registrazione per nuovi fornitori basato su questa lista': Copilot genera un modulo interattivo che si compila nei campi della lista. Oppure chiedi 'esporta il riepilogo del progetto come PDF': Copilot produce un documento con titolo, tabella KPI e conclusioni formattati.",
+      "detail": {
+        "steps": "1. Apri una lista o raccolta in SharePoint e avvia Copilot dal pannello laterale.\n2. Per creare un PDF: chiedi a Copilot di 'generare un documento PDF' con il contenuto desiderato — Copilot compone il layout e te lo offre da scaricare.\n3. Per creare un modulo: chiedi a Copilot di 'costruire un modulo su questa lista' — il modulo si popola automaticamente con i campi della lista.\n4. Per salvare una dashboard come vista: apri la vista dashboard esistente e usa 'Salva come vista' dal menu Copilot.\n5. In OneDrive, esplora la nuova galleria prompt per trovare suggerimenti contestuali basati sui tuoi file recenti.",
+        "prompts": [
+          "Crea un PDF con il riepilogo delle attività aperte in questa lista, includi una tabella con scadenze e responsabili.",
+          "Costruisci un modulo di richiesta basato sulla lista [Nome Lista]: includi i campi obbligatori e un'introduzione per l'utente.",
+          "Salva questa dashboard come vista principale della raccolta documenti di progetto."
+        ],
+        "tips": [
+          "La creazione PDF include la possibilità di inserire immagini e tabelle formattate — utile per report di progetto e documentazione cliente.",
+          "Il modulo interattivo si aggiorna automaticamente se aggiungi nuovi campi alla lista SharePoint sottostante.",
+          "⚠️ Alcune funzioni (creazione PDF, moduli avanzati) richiedono abilitazione da parte dell'admin in SharePoint Admin Center. Verifica con il tuo IT se le funzioni non sono visibili."
+        ]
+      },
+      "source": {
+        "label": "TechCommunity SP Blog — What's New in Copilot in SharePoint: December 2026",
+        "url": "https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424",
+        "note": "Aggiornamento dicembre 2026. PDF, moduli interattivi su liste, dashboard come vista, galleria prompt OneDrive."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA dicembre 2026 in SharePoint Online. Alcune funzioni richiedono abilitazione admin."
+      }
+    },
+    {
+      "id": "cowork-longcontext",
+      "app": "Copilot Cowork",
+      "cat": "c-chat",
+      "ico": "📝",
+      "name": "Cowork accetta prompt fino a 250.000 caratteri: contesto illimitato per task lunghi",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Copilot Cowork ora accetta prompt fino a <strong>250.000 caratteri</strong> nella casella di input — 15 volte il limite precedente di 16.000. Questo rende Cowork adatto a task che richiedono molto contesto: analisi di documenti lunghi, revisione di contratti, bozze basate su specifiche dettagliate o su intere conversazioni.",
+      "example": "Stai analizzando le specifiche tecniche di un appalto pubblico: 150 pagine in formato testo. Incolla l'intero documento nella casella di input di Cowork e chiedi 'Identifica tutti i requisiti di conformità con relative scadenze'. Cowork elabora l'intero documento in un unico task senza tagli.",
+      "detail": {
+        "steps": "1. Apri Copilot Cowork (da copilot.microsoft365.com oppure da Copilot Chat → menu Cowork).\n2. Nella casella di input, incolla il testo lungo o le istruzioni dettagliate — fino a 250.000 caratteri.\n3. Aggiungi le istruzioni del task dopo il contesto: 'Basandoti sul documento sopra, [richiesta specifica]'.\n4. Avvia il task. Cowork elabora l'intero input senza troncamenti.\n5. Se il testo supera i 250.000 caratteri, suddividilo in sezioni tematiche e usa task separati collegati tra loro.",
+        "prompts": [
+          "Leggi questo contratto completo [incolla testo] e identifica tutte le clausole di rescissione, penali e obblighi di riservatezza. Crea un riepilogo strutturato con riferimenti alle sezioni specifiche.",
+          "Analizza questa trascrizione di riunione [incolla testo]: estrai le decisioni prese, le azioni assegnate e le questioni aperte. Formatta in tabella con responsabile e scadenza.",
+          "Basandoti su queste specifiche di prodotto [incolla documento]: crea un piano di test completo con casi d'uso, scenari limite e criteri di accettazione."
+        ],
+        "tips": [
+          "Il limite di 250.000 caratteri si riferisce all'input della casella di testo. I file allegati (PDF, Word, Excel) hanno un limite separato di 200 MB per file.",
+          "Per documenti molto lunghi, considera di incollare il testo estratto invece del file allegato: questo sfrutta il limite di 250.000 caratteri per garantire che Cowork lavori sull'intera fonte.",
+          "⚠️ Task con grandi quantità di testo possono richiedere più tempo di elaborazione. Lascia Cowork attivo in background — riceverai una notifica al completamento."
+        ]
+      },
+      "source": {
+        "label": "Learn Microsoft — What's new in Copilot Cowork",
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new",
+        "note": "Nuova funzione: input fino a 250.000 caratteri, esteso da 16.000."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA dicembre 2026. Disponibile automaticamente in Copilot Cowork per tutti gli utenti M365 Copilot."
+      }
+    },
+    {
+      "id": "copilot-federated-write",
+      "app": "Microsoft 365 Copilot",
+      "cat": "c-other",
+      "ico": "🔌",
+      "name": "Connettori federati ora scrivono: Copilot crea, modifica e cancella in sistemi terzi",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Da <strong>1 dicembre 2026</strong>, i connettori federati M365 Copilot supportano operazioni di <strong>scrittura, aggiornamento e cancellazione</strong> nei sistemi terzi connessi — non solo lettura. Puoi chiedere a Copilot di creare un ticket in ServiceNow, aggiornare un'opportunità in Salesforce o eliminare un record, direttamente dalla chat. <strong>Ogni azione di scrittura o cancellazione richiede la conferma esplicita dell'utente</strong> prima dell'esecuzione. Gli admin possono disabilitare le azioni di scrittura/cancellazione nel Microsoft 365 Admin Center.",
+      "example": "Durante una chiamata con un cliente, apri Copilot Chat e dici 'Crea un'opportunità in Salesforce per Acme Corp, valore 50.000€, chiusura prevista 31 marzo 2027'. Copilot mostra un'anteprima dell'opportunità e chiede conferma. Dopo il tuo ok, l'opportunità viene creata in Salesforce senza aprire il CRM.",
+      "detail": {
+        "steps": "1. Assicurati che il connettore federato per il sistema target sia configurato e abilitato per le operazioni di scrittura dal tuo admin in M365 Admin Center → Copilot → Connectors.\n2. In Copilot Chat, formula la richiesta di scrittura: 'Crea / Aggiorna / Elimina [record] in [sistema]'.\n3. Copilot mostra un'anteprima dell'azione con i dati che verranno creati, modificati o eliminati.\n4. Conferma l'azione per eseguirla oppure modifica i dettagli prima di confermare.\n5. Per disabilitare le azioni di scrittura per un connettore specifico: M365 Admin Center → Copilot → Connectors → [connettore] → disabilita 'Write and delete actions'.",
+        "prompts": [
+          "Crea un ticket di supporto prioritario in ServiceNow per il cliente [Cliente]: problema [descrizione], categoria 'Interruzione servizio', assegna al team [Team].",
+          "Aggiorna l'opportunità [Nome] in Salesforce: sposta la fase a 'Proposta inviata' e aggiorna la data di chiusura al [data].",
+          "Elimina il record duplicato per il fornitore [Nome] in [sistema]: mantieni quello con il codice [codice]."
+        ],
+        "tips": [
+          "La conferma esplicita è sempre richiesta per azioni di scrittura e cancellazione: Copilot non esegue mai modifiche automaticamente senza il tuo ok esplicito.",
+          "Gli admin possono controllare granularmente quali azioni (solo lettura, lettura+scrittura, lettura+scrittura+cancellazione) sono permesse per ciascun connettore — per sistema e per gruppo di utenti.",
+          "⚠️ EU/EFTA/UK: verifica con il tuo admin che le azioni di scrittura rispettino le policy DLP e le normative sul trattamento dei dati prima di abilitare le operazioni di modifica sui sistemi con dati personali."
+        ]
+      },
+      "source": {
+        "label": "Microsoft 365 Copilot — Release Notes 1 dicembre 2026",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "note": "Nuova funzionalità di scrittura per i connettori federati: crea, aggiorna ed elimina contenuti in sistemi terzi con conferma utente. GA 1 dicembre 2026."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 1 dicembre 2026. Richiede connettori federati configurati con write access. Admin controlla l'abilitazione per connettore."
       }
     }
   ],
@@ -3759,6 +3858,15 @@
       "tag": "Modelli AI · Aggiornamenti post-Ignite",
       "cov": "GPT-6.2 Sol e GPT-6.2 Astra GA (20 nov) · Guida al selettore modelli: Sol vs Astra vs Claude Fable 5.2 vs Opus 5.5 · Riepilogo novità operative di novembre",
       "note": "Settimana di consolidamento post-Ignite. Due angoli: 1) Nuovi modelli GPT-6.2 — Sol (velocità per task quotidiani) e Astra (ragionamento per analisi complesse): spiegare la differenza pratica con esempi concreti, quando scegliere l'uno o l'altro. 2) Guida pratica al selettore modelli — matrix completa: Sol per email/bozze/riassunti, Astra per analisi/agenti/ricerche, Fable 5.2 per creatività/marketing/narrativa, Opus 5.5 per ragionamento approfondito. Riepilogare le funzioni GA di novembre che vale la pena provare subito: Teams voice enrollment, Admin SP sources, app Copilot con file Office integrati. Tono: dicembre è il mese del consolidamento — aiutare a scegliere gli strumenti giusti per ogni situazione."
+    },
+    {
+      "w": "W36",
+      "d": "8–12 dic",
+      "hot": true,
+      "theme": "SharePoint genera PDF, Cowork senza limiti e Copilot scrive nei tuoi sistemi",
+      "tag": "GA — SharePoint · Cowork · Connettori",
+      "cov": "SharePoint Copilot dicembre: PDF, moduli interattivi su liste, dashboard come vista · Cowork con input 250.000 caratteri · Connettori federati con azioni di scrittura GA (1 dic)",
+      "note": "Tre novità GA da comunicare questa settimana: 1) SharePoint Copilot dicembre — focus sulle due funzioni più pratiche: il PDF generato da Copilot (utile per report di progetto e documentazione cliente) e i moduli interattivi su liste SharePoint (alternativa no-code ai form tradizionali). Spiegare anche la dashboard come vista salvata. 2) Cowork 250.000 caratteri — il cambiamento che sblocca i task lunghi: spiegare con un esempio concreto (contratto di 100 pagine, specifiche tecniche complete). Ribadire che non serve configurazione. 3) Connettori federati con scrittura — la funzione più potente ma anche più delicata: spiegare il meccanismo di conferma esplicita (Copilot non scrive mai senza il tuo ok), gli use case pratici (CRM, ticketing), e il controllo admin. Tono: dicembre porta funzioni che cambiano il flusso di lavoro — da 'Copilot che risponde' a 'Copilot che agisce', con il controllo sempre nelle mani dell'utente."
     }
   ]
 }
