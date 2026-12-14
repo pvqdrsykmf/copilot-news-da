@@ -1,7 +1,7 @@
 {
   "meta": {
     "edition": "Febbraio – Giugno 2026",
-    "updated": "7 dic 2026",
+    "updated": "14 dic 2026",
     "alert": {
       "active": true,
       "text": "Dal 15 aprile 2026 Copilot non è più gratuito nelle app Office per molti utenti. Cerca la scheda \"Copilot sparisce da Word, Excel e PowerPoint\" per capire se sei coinvolto."
@@ -3450,7 +3450,7 @@
       "ico": "📄",
       "name": "SharePoint Copilot dicembre 2026: PDF, moduli interattivi e dashboard come vista",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "L'aggiornamento <strong>dicembre 2026 di Copilot in SharePoint</strong> porta cinque novità principali: <strong>creazione PDF</strong> (Copilot compone testo, tabelle, immagini e link in un PDF finito), <strong>moduli interattivi su liste e raccolte</strong> (Copilot costruisce un modulo guidato su qualsiasi lista SharePoint), <strong>dashboard live come vista salvata</strong>, <strong>report interattivi avanzati</strong> e una <strong>galleria prompt in OneDrive</strong>. Quando la richiesta è ambigua, Copilot si ferma e pone domande di chiarimento prima di procedere.",
       "example": "Hai una lista SharePoint con i tuoi fornitori. Chiedi a Copilot di 'creare un modulo di registrazione per nuovi fornitori basato su questa lista': Copilot genera un modulo interattivo che si compila nei campi della lista. Oppure chiedi 'esporta il riepilogo del progetto come PDF': Copilot produce un documento con titolo, tabella KPI e conclusioni formattati.",
       "detail": {
@@ -3483,7 +3483,7 @@
       "ico": "📝",
       "name": "Cowork accetta prompt fino a 250.000 caratteri: contesto illimitato per task lunghi",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Copilot Cowork ora accetta prompt fino a <strong>250.000 caratteri</strong> nella casella di input — 15 volte il limite precedente di 16.000. Questo rende Cowork adatto a task che richiedono molto contesto: analisi di documenti lunghi, revisione di contratti, bozze basate su specifiche dettagliate o su intere conversazioni.",
       "example": "Stai analizzando le specifiche tecniche di un appalto pubblico: 150 pagine in formato testo. Incolla l'intero documento nella casella di input di Cowork e chiedi 'Identifica tutti i requisiti di conformità con relative scadenze'. Cowork elabora l'intero documento in un unico task senza tagli.",
       "detail": {
@@ -3516,7 +3516,7 @@
       "ico": "🔌",
       "name": "Connettori federati ora scrivono: Copilot crea, modifica e cancella in sistemi terzi",
       "st": "avail",
-      "isNew": true,
+      "isNew": false,
       "impact": "Da <strong>1 dicembre 2026</strong>, i connettori federati M365 Copilot supportano operazioni di <strong>scrittura, aggiornamento e cancellazione</strong> nei sistemi terzi connessi — non solo lettura. Puoi chiedere a Copilot di creare un ticket in ServiceNow, aggiornare un'opportunità in Salesforce o eliminare un record, direttamente dalla chat. <strong>Ogni azione di scrittura o cancellazione richiede la conferma esplicita dell'utente</strong> prima dell'esecuzione. Gli admin possono disabilitare le azioni di scrittura/cancellazione nel Microsoft 365 Admin Center.",
       "example": "Durante una chiamata con un cliente, apri Copilot Chat e dici 'Crea un'opportunità in Salesforce per Acme Corp, valore 50.000€, chiusura prevista 31 marzo 2027'. Copilot mostra un'anteprima dell'opportunità e chiede conferma. Dopo il tuo ok, l'opportunità viene creata in Salesforce senza aprire il CRM.",
       "detail": {
@@ -3540,6 +3540,39 @@
       "rollout": {
         "stage": "ga",
         "note": "GA 1 dicembre 2026. Richiede connettori federati configurati con write access. Admin controlla l'abilitazione per connettore."
+      }
+    },
+    {
+      "id": "copilot-standalone",
+      "app": "Microsoft 365 Copilot",
+      "cat": "c-other",
+      "ico": "🌍",
+      "name": "Copilot senza abbonamento Microsoft 365: disponibile dal 1° dicembre, con Google Workspace",
+      "st": "avail",
+      "isNew": true,
+      "impact": "Dal <strong>1° dicembre 2026</strong>, <strong>Copilot è acquistabile senza un abbonamento Microsoft 365</strong>. La stessa esperienza — modelli OpenAI e Anthropic, integrazione con Word, Excel, PowerPoint, Cowork, Code e Autopilot — è ora disponibile anche per chi usa Google Workspace, con plugin per Drive, Sheets, Calendar e Gmail. Chi ha già la licenza M365 Copilot mantiene l'integrazione più profonda con Outlook, Teams, SharePoint e OneDrive.",
+      "example": "La tua organizzazione usa Google Workspace ma non Microsoft 365. Da oggi puoi acquistare Copilot direttamente: colleghi Drive e Sheets, usi i modelli GPT e Claude, e hai accesso a Cowork, Code e Autopilot — senza migrare a Microsoft 365.",
+      "detail": {
+        "steps": "1. Vai su microsoft.com/copilot per acquistare la licenza standalone (senza abbonamento M365).\n2. Collega i plugin Google Workspace (Drive, Sheets, Calendar, Gmail) dall'interfaccia di configurazione Copilot.\n3. Usa Copilot Chat con Work IQ per accedere ai file Google Drive come contesto.\n4. Per le organizzazioni M365: nessuna azione richiesta — l'integrazione con Outlook, Teams, SharePoint e OneDrive rimane invariata e più profonda.",
+        "prompts": [
+          "Riassumi il documento in Google Drive [link] e dimmi i 3 punti principali.",
+          "Crea una presentazione PowerPoint basata sul foglio Google Sheets [link].",
+          "Quali riunioni ho nel mio Google Calendar questa settimana che richiedono una preparazione?"
+        ],
+        "tips": [
+          "Chi ha già M365 Copilot: nessun cambiamento. L'integrazione con Teams, Outlook, SharePoint e OneDrive è più profonda e rimane un vantaggio esclusivo degli utenti M365.",
+          "Plugin Google Workspace: Drive, Sheets, Calendar e Gmail sono disponibili come connettori. L'admin deve abilitarli nel centro di amministrazione Copilot.",
+          "⚠️ EU/EFTA/UK: le stesse restrizioni sui modelli Claude si applicano alla versione standalone — Claude è off per default e richiede abilitazione admin."
+        ]
+      },
+      "source": {
+        "label": "Microsoft Copilot Blog — Expanding the availability of Copilot (1 dic 2026)",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+        "note": "GA 1 dicembre 2026. Copilot senza M365 subscription. Plugin Google Workspace (Drive, Sheets, Calendar, Gmail)."
+      },
+      "rollout": {
+        "stage": "ga",
+        "note": "GA 1 dicembre 2026. Disponibile per acquisto senza abbonamento M365. Plugin Google Workspace inclusi."
       }
     }
   ],
@@ -3867,6 +3900,15 @@
       "tag": "GA — SharePoint · Cowork · Connettori",
       "cov": "SharePoint Copilot dicembre: PDF, moduli interattivi su liste, dashboard come vista · Cowork con input 250.000 caratteri · Connettori federati con azioni di scrittura GA (1 dic)",
       "note": "Tre novità GA da comunicare questa settimana: 1) SharePoint Copilot dicembre — focus sulle due funzioni più pratiche: il PDF generato da Copilot (utile per report di progetto e documentazione cliente) e i moduli interattivi su liste SharePoint (alternativa no-code ai form tradizionali). Spiegare anche la dashboard come vista salvata. 2) Cowork 250.000 caratteri — il cambiamento che sblocca i task lunghi: spiegare con un esempio concreto (contratto di 100 pagine, specifiche tecniche complete). Ribadire che non serve configurazione. 3) Connettori federati con scrittura — la funzione più potente ma anche più delicata: spiegare il meccanismo di conferma esplicita (Copilot non scrive mai senza il tuo ok), gli use case pratici (CRM, ticketing), e il controllo admin. Tono: dicembre porta funzioni che cambiano il flusso di lavoro — da 'Copilot che risponde' a 'Copilot che agisce', con il controllo sempre nelle mani dell'utente."
+    },
+    {
+      "w": "W37",
+      "d": "15–19 dic",
+      "hot": false,
+      "theme": "Copilot senza Microsoft 365: l'AI arriva su Google Workspace e oltre",
+      "tag": "Disponibilità · Licensing · Google Workspace",
+      "cov": "Copilot standalone senza M365 subscription (1 dic) · Plugin Google Workspace (Drive, Sheets, Calendar, Gmail) · Riepilogo novità dicembre 2026",
+      "note": "Due angoli per la settimana prima delle feste: 1) Copilot standalone — l'annuncio che cambia le regole: spiegare cosa significa per chi usa Google Workspace, cosa si guadagna rispetto a M365 e cosa rimane esclusivo M365 (Teams, Outlook, SharePoint, OneDrive). 2) Riepilogo dicembre 2026: le novità GA del mese da portarsi nelle ferie (connettori federati con scrittura, Cowork 250k, SP PDF/moduli, Copilot standalone). Tono: dicembre chiude un anno di trasformazioni profonde — Copilot non è più solo un'estensione di Microsoft 365."
     }
   ]
 }
